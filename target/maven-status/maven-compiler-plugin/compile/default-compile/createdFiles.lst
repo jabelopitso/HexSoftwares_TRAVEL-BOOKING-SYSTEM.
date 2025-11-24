@@ -1,0 +1,7 @@
+com/hexsoftware/travel/model/Booking.class
+com/hexsoftware/travel/TravelBookingApp.class
+com/hexsoftware/travel/service/TravelBookingService.class
+com/hexsoftware/travel/model/User.class
+com/hexsoftware/travel/model/Flight.class
+com/hexsoftware/travel/model/Transportation.class
+com/hexsoftware/travel/model/Hotel.class
